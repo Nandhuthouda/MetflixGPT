@@ -1,13 +1,13 @@
 import React from 'react';
 import { useState } from 'react';
-import './App.css';
+// import './App.css';
+import Body from './Components/Body';
 
 function App() {
   return (
     <>
-      <div className='text-3xl text-green-800'>
-        hi iam nandhu
-      </div>
+    {/* <h2>Hello World</h2> */}
+        <Body/>
     </>
   );
 }
